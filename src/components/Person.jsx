@@ -1,4 +1,4 @@
-export default function Person(name)
+export default function Person({name})
 {
     return(
         <div>
