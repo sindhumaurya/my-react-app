@@ -5,7 +5,7 @@ export default function App()
 {
   return(
     
-      <div> <Welcome /> <Person />
+      <div> <Welcome /> <Person name="JAVA"/>
       </div>
     
   )
